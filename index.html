@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="hu">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101d28">
+<title>Boldog karácsonyt!</title>
+<link rel="stylesheet" href="stilus.css">
+<main class="cover">
+  <header><span class="star" aria-hidden="true">✷</span><h1>Boldog <i>karácsonyt!</i></h1></header>
+  <div class="frame"><video id="nyito" aria-label="Karácsonyi nyitóvideó" autoplay muted loop playsinline preload="auto" src="media/nyito.mp4"></video></div>
+  <a class="button" href="uzenet.html">Tovább</a>
+</main>
+<script>
+  const video = document.getElementById('nyito');
+  video.play().catch(() => { video.controls = true; });
+</script>
+</html>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+<defs>
+<radialGradient id="sky"><stop stop-color="#455065"/><stop offset="1" stop-color="#182635"/></radialGradient>
+<linearGradient id="silk" x2=".8" y2="1"><stop stop-color="#ffdfda"/><stop offset=".45" stop-color="#ffa5b7"/><stop offset="1" stop-color="#ae537f"/></linearGradient>
+<path id="heart" d="M0 39C-13 30-58 2-58-27c0-32 40-43 58-15 18-28 58-17 58 15C58 2 13 30 0 39Z"/>
+<path id="glint" d="M0-8Q0-1 6 0Q0 1 0 8Q0 1-6 0Q0-1 0-8Z"/>
+</defs>
+<rect width="800" height="450" fill="url(#sky)"/>
+<g fill="#e1fff1"><use href="#glint" x="170" y="146"/><use href="#glint" x="568" y="121"/><use href="#glint" x="611" y="253"/><use href="#glint" x="272" y="292"/></g>
+<g fill="url(#silk)"><use href="#heart" transform="translate(386 194) rotate(-13) scale(1.05)"/><use href="#heart" transform="translate(469 150) rotate(17) scale(.43)"/></g>
+</svg>
